@@ -318,7 +318,7 @@ http://localhost:8000/docs
 
 Machine Learning | Data Science | Music Production
 
-GitHub: [@naveenshekhar23](https://github.com/naveenshekhar23)
+Author: naveenshekhar23
 
 ---
 

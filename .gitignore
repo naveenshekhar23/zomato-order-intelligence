@@ -31,3 +31,5 @@ chroma_store/
 # Temporary files
 *.tmp
 *.log
+!models/*.joblib
+!models/*.pt
