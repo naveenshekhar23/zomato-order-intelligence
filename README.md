@@ -27,6 +27,31 @@ All datasets are synthetically generated using a fixed random seed. No real Zoma
 
 ## 2. System Architecture
 
+```mermaid
+flowchart TD
+    A["Synthetic Data Generation"] --> B["Part A: Data Auditing & Cleaning"]
+    B --> C["Part B: Predictive Machine Learning"]
+    C --> D["ETA Regression"]
+    C --> E["Cancellation Risk Classification"]
+    C --> F["PyTorch Neural Challenger"]
+    D --> G["Part C: Customer Intelligence"]
+    E --> G
+    F --> G
+    G --> H["Customer Segmentation"]
+    G --> I["Anomaly Detection"]
+    G --> J["Item-based Recommendations"]
+    H --> K["Part D: RAG Support Assistant"]
+    I --> K
+    J --> K
+    K --> L["Document Embeddings & ChromaDB"]
+    L --> M["Retrieval, Reranking & Guardrails"]
+    M --> N["Part E: FastAPI Serving"]
+    N --> O["API Verification"]
+    N --> P["Latency Monitoring"]
+    N --> Q["Drift Detection & Fairness Audit"]
+    N --> R["Release Gates"]
+```
+
 The platform is organised into five stages:
 
 ```text
