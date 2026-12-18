@@ -1,0 +1,15 @@
+# Extra packages to install on Google Colab without downgrading Colab's pre-installed
+# numpy, pandas, scipy, scikit-learn, or torch.
+# Usage in Colab: !pip install -q -r requirements-colab.txt
+imbalanced-learn
+xgboost
+shap
+fastapi
+uvicorn
+pydantic
+httpx
+chromadb
+rank-bm25
+langchain-text-splitters
+sentence-transformers
+transformers

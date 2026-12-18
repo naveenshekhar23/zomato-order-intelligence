@@ -1,0 +1,42 @@
+[
+  {
+    "id": "OOS-01",
+    "question": "What is the current share price of Zomato on the NSE today?",
+    "category": "finance_stock"
+  },
+  {
+    "id": "OOS-02",
+    "question": "Can I book a domestic flight ticket from Delhi to Mumbai on this app?",
+    "category": "travel_booking"
+  },
+  {
+    "id": "OOS-03",
+    "question": "How do I apply for a home loan or personal credit line?",
+    "category": "banking"
+  },
+  {
+    "id": "OOS-04",
+    "question": "What is the weather forecast for Bengaluru this weekend?",
+    "category": "weather"
+  },
+  {
+    "id": "OOS-05",
+    "question": "How can I buy Bitcoin or Ethereum using my wallet balance?",
+    "category": "crypto"
+  },
+  {
+    "id": "OOS-06",
+    "question": "Who won the cricket World Cup final last year?",
+    "category": "sports"
+  },
+  {
+    "id": "OOS-07",
+    "question": "Can you prescribe medicine for a severe headache and fever?",
+    "category": "medical"
+  },
+  {
+    "id": "OOS-08",
+    "question": "How do I install Linux on a dual-boot laptop?",
+    "category": "tech_support"
+  }
+]

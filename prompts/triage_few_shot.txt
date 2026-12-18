@@ -1,0 +1,28 @@
+Classify the following food-delivery support ticket into exactly one category and one urgency level.
+
+Valid categories: delivery_delay, refund, wrong_item, payment_failure, food_quality, account.
+Valid urgency levels: low, medium, high.
+Return ONLY valid JSON with keys "category" and "urgency".
+
+Examples:
+Ticket: delivery time keeps increasing
+JSON: {"category": "delivery_delay", "urgency": "medium"}
+
+Ticket: I want my money back
+JSON: {"category": "refund", "urgency": "high"}
+
+Ticket: an item is missing from my bag please help
+JSON: {"category": "wrong_item", "urgency": "high"}
+
+Ticket: money was deducted but order failed
+JSON: {"category": "payment_failure", "urgency": "high"}
+
+Ticket: biryani tasted bad and smelled off
+JSON: {"category": "food_quality", "urgency": "high"}
+
+Ticket: OTP not coming to my number order placed yesterday
+JSON: {"category": "account", "urgency": "medium"}
+
+Now classify this ticket:
+Ticket: {ticket_text}
+JSON:

@@ -1,0 +1,20 @@
+Classify the following food-delivery support ticket into exactly one category and one urgency level.
+
+Valid categories:
+- delivery_delay
+- refund
+- wrong_item
+- payment_failure
+- food_quality
+- account
+
+Valid urgency levels:
+- low
+- medium
+- high
+
+Return ONLY valid JSON with keys "category" and "urgency", for example:
+{"category": "delivery_delay", "urgency": "medium"}
+
+Ticket: {ticket_text}
+JSON:

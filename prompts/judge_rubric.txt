@@ -1,0 +1,11 @@
+Evaluate the assistant's answer against the reference policy on two 1-to-5 scales:
+- accuracy (1 = completely wrong, 3 = partially correct, 5 = fully accurate and complete)
+- groundedness (1 = hallucinated/unsupported, 3 = mixed, 5 = strictly supported by reference policy)
+
+Return ONLY valid JSON:
+{"accuracy": 5, "groundedness": 5, "reason": "short explanation"}
+
+Question: {question}
+Reference policy: {reference_policy}
+Assistant answer: {answer}
+JSON:

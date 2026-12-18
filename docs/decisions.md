@@ -1,0 +1,7 @@
+# Architecture & Engineering Decisions Log
+
+1. **Leak-Free Feature Pipelines (`src/features.py`)**: All frequency encodings (`restaurant_order_freq`), median/mode imputers, scalers, and one-hot encoders are fit strictly on `data/train.csv` and bundled inside saved `joblib` pipelines.
+2. **Cost-Sensitive Threshold Selection (`models/cancel_threshold.json`)**: Because cancellations are rare (~6.5%), default `0.50` thresholding misses most cancellations. Optimizing threshold on validation expected business cost reduces test cost substantially compared to `0.50`.
+3. **Hybrid RRF + Cross-Encoder Re-Ranking (`app/assistant.py`)**: Combining `BM25Okapi` with `all-MiniLM-L6-v2` dense retrieval via Reciprocal Rank Fusion and re-ranking top candidates with `cross-encoder/ms-marco-MiniLM-L-6-v2` maximizes Hit@3 and MRR over single-signal retrieval.
+4. **CPU-Friendly LLM Fallback (`USE_LOCAL_LLM=0`)**: To guarantee fast, deterministic reproduction on CPU-only machines and Google Colab without GPU timeouts, `app/assistant.py` defaults to the rubric-approved deterministic stub while keeping `Qwen/Qwen2.5-0.5B-Instruct` selectable via `USE_LOCAL_LLM=1`.
+5. **Google Colab Portability**: Every runnable script resolves `REPO_ROOT` relative to `__file__`, calls `os.chdir(REPO_ROOT)`, and inserts `REPO_ROOT` onto `sys.path`, while `requirements-colab.txt` installs only missing extras without disturbing Colab's pre-installed NumPy/SciPy/PyTorch stack.
